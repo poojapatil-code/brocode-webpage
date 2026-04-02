@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BroCode</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card */
+.container {
+    background: lightgoldenrodyellow;
+    padding: 60px;
+    width: 320px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+/* Logo */
+.logo {
+    width: 120px;
+    margin-bottom: 15px;
+}
+
+/* Heading */
+h2 {
+    margin-bottom: 15px;
+}
+
+/* Inputs */
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/* Button */
+button {
+    width: 95%;
+    padding: 10px;
+    background: #2c5364;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1c3a4a;
+}
+
+/* Toggle */
+.toggle {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #007bff;
+    cursor: pointer;
+}
+
+/* Hide signup */
+#signup {
+    display: none;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- LOGO -->
+    <img src="brocode1.jpg" class="logo" alt="BroCode Logo">
+
+    <!-- LOGIN -->
+    <div id="login">
+        <h2>Login</h2>
+        <input type="text" placeholder="Username">
+        <input type="password" placeholder="Password">
+        <button>Login</button>
+
+        <div class="toggle" onclick="showSignup()">
+            Create new account
+        </div>
+    </div>
+
+    <!-- SIGNUP -->
+    <div id="signup">
+        <h2>Sign Up</h2>
+        <input type="text" placeholder="Full Name">
+        <input type="email" placeholder="Email">
+        <input type="password" placeholder="Password">
+        <button>Register</button>
+
+        <div class="toggle" onclick="showLogin()">
+            Already have account? Login
+        </div>
+    </div>
+
+</div>
+
+<script>
+function showSignup() {
+    document.getElementById("login").style.display = "none";
+    document.getElementById("signup").style.display = "block";
+}
+
+function showLogin() {
+    document.getElementById("signup").style.display = "none";
+    document.getElementById("login").style.display = "block";
+}
+</script>
+
+</body>
+</html>
